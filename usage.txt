@@ -1,0 +1,6 @@
+pip install -r requirements.txt
+(Virtual ENV recommended)
+
+python iphunter.py
+python iphunter.py 8.8.8.8
+python iphunter.py 2001:4860:4860::8888
